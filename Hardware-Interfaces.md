@@ -1,1 +1,3 @@
+<Describe the logical and physical characteristics of each interface between the software product and the hardware components of the system. This may include the supported device types, the nature of the data and control interactions between the software and the hardware, and communication protocols to be used.>
+
 [[Prev|User Interfaces]]	[[Next|Software Interfaces]]	
